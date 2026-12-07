@@ -1,0 +1,8 @@
+[
+  { "id": "cancun", "nombre": "Cancún", "pais": "México", "emoji": "🏖️", "descripcion": "Playas de arena blanca y mar turquesa en el Caribe mexicano.", "actividades": ["Snorkel en Isla Mujeres", "Ruinas de Tulum", "Cenotes", "Vida nocturna"] },
+  { "id": "paris", "nombre": "París", "pais": "Francia", "emoji": "🗼", "descripcion": "La ciudad de la luz: arte, gastronomía y arquitectura.", "actividades": ["Torre Eiffel", "Museo del Louvre", "Paseo por el Sena", "Montmartre"] },
+  { "id": "tokio", "nombre": "Tokio", "pais": "Japón", "emoji": "🏯", "descripcion": "Tradición milenaria y tecnología de vanguardia.", "actividades": ["Templo Senso-ji", "Cruce de Shibuya", "Mercado Tsukiji", "Monte Fuji (excursión)"] },
+  { "id": "roma", "nombre": "Roma", "pais": "Italia", "emoji": "🏛️", "descripcion": "Historia viva entre el Coliseo, el Vaticano y trattorias.", "actividades": ["Coliseo", "Fontana di Trevi", "Museos Vaticanos", "Tour gastronómico"] },
+  { "id": "cusco", "nombre": "Cusco", "pais": "Perú", "emoji": "⛰️", "descripcion": "Antigua capital inca, puerta de entrada a Machu Picchu.", "actividades": ["Machu Picchu", "Valle Sagrado", "Montaña de 7 colores", "Mercado de San Pedro"] },
+  { "id": "reikiavik", "nombre": "Reikiavik", "pais": "Islandia", "emoji": "🌌", "descripcion": "Auroras boreales, géiseres y paisajes volcánicos.", "actividades": ["Laguna Azul", "Aurora boreal", "Círculo Dorado", "Avistamiento de ballenas"] }
+]
